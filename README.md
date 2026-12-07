@@ -154,3 +154,23 @@ Public contribution data only; panels refresh via GitHub Actions. Projects are e
 
 Projects are experimental; see individual documentation and build status.
 <!-- /nextech-v6 -->
+
+<!-- nextech-final -->
+## Engineering catalog | Quality dashboard
+
+[Portfolio](https://petrocelli900.github.io/Petrocelli900/) · [Downloads](https://petrocelli900.github.io/Petrocelli900/downloads.html)
+
+| Project | Purpose | Automation |
+| --- | --- | --- |
+| [System Monitor](https://github.com/Petrocelli900/nextech-system-monitor) | Monitoramento local de recursos Windows | [![CI](https://github.com/Petrocelli900/nextech-system-monitor/actions/workflows/quality.yml/badge.svg)](https://github.com/Petrocelli900/nextech-system-monitor/actions) |
+| [Network Diagnostics](https://github.com/Petrocelli900/nextech-network-diagnostics) | Diagnostico de conectividade e DNS | [![CI](https://github.com/Petrocelli900/nextech-network-diagnostics/actions/workflows/quality.yml/badge.svg)](https://github.com/Petrocelli900/nextech-network-diagnostics/actions) |
+| [Hardware Inventory](https://github.com/Petrocelli900/nextech-hardware-inventory) | Inventario local de hardware | [![CI](https://github.com/Petrocelli900/nextech-hardware-inventory/actions/workflows/quality.yml/badge.svg)](https://github.com/Petrocelli900/nextech-hardware-inventory/actions) |
+| [Backup Manager](https://github.com/Petrocelli900/nextech-backup-manager) | Copias locais versionadas | [![CI](https://github.com/Petrocelli900/nextech-backup-manager/actions/workflows/quality.yml/badge.svg)](https://github.com/Petrocelli900/nextech-backup-manager/actions) |
+| [Windows Health](https://github.com/Petrocelli900/nextech-windows-optimizer) | Relatorio de saude sem alterar o sistema | [![CI](https://github.com/Petrocelli900/nextech-windows-optimizer/actions/workflows/quality.yml/badge.svg)](https://github.com/Petrocelli900/nextech-windows-optimizer/actions) |
+| [Help Desk](https://github.com/Petrocelli900/nextech-help-desk) | Chamados locais com SQLite | [![CI](https://github.com/Petrocelli900/nextech-help-desk/actions/workflows/quality.yml/badge.svg)](https://github.com/Petrocelli900/nextech-help-desk/actions) |
+| [IT Assistant](https://github.com/Petrocelli900/nextech-ai-assistant) | Suporte baseado em regras, sem IA generativa | [![CI](https://github.com/Petrocelli900/nextech-ai-assistant/actions/workflows/quality.yml/badge.svg)](https://github.com/Petrocelli900/nextech-ai-assistant/actions) |
+| [PhoneBox](https://github.com/Petrocelli900/nextech-phonebox) | Painel de RAM e disco via rede local | [![CI](https://github.com/Petrocelli900/nextech-phonebox/actions/workflows/quality.yml/badge.svg)](https://github.com/Petrocelli900/nextech-phonebox/actions) |
+| [Desktop](https://github.com/Petrocelli900/nextech-desktop) | Painel grafico e exportacao JSON | [![CI](https://github.com/Petrocelli900/nextech-desktop/actions/workflows/build.yml/badge.svg)](https://github.com/Petrocelli900/nextech-desktop/actions) |
+
+All projects are experimental. CI badges report actual workflow status; syntax checks do not establish functional reliability. Desktop releases are unsigned previews.
+<!-- /nextech-final -->
