@@ -1,0 +1,23 @@
+name: Publish toolkit containers
+on: workflow_dispatch
+permissions:
+  contents: read
+  packages: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        tool: [file-hash, ip-tools, password-generator]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build and publish
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TOOL: ${{ matrix.tool }}
+        run: |
+          echo "$GH_TOKEN" | docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin
+          image="ghcr.io/${GITHUB_REPOSITORY_OWNER,,}/nextech-$TOOL:0.1.0"
+          docker build -t "$image" "packages/$TOOL"
+          docker run --rm "$image" --help
+          docker push "$image"
