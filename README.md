@@ -88,3 +88,26 @@ Métricas públicas atualizadas automaticamente pelo GitHub Actions. Não inclue
 
 ---
 <div align="center"><strong>NEXTECH INFORMÁTICA</strong><br/>Build. Learn. Improve.</div>
+
+<!-- ultimate-start -->
+## NexTech Lab | Projetos práticos
+
+| Projeto | O que faz | Código |
+| --- | --- | --- |
+| System Monitor | CPU, RAM e disco em tempo real | [Abrir](https://github.com/Petrocelli900/nextech-system-monitor) |
+| Network Diagnostics | DNS e conectividade HTTPS | [Abrir](https://github.com/Petrocelli900/nextech-network-diagnostics) |
+| Hardware Inventory | Inventário local em JSON | [Abrir](https://github.com/Petrocelli900/nextech-hardware-inventory) |
+
+Protótipos iniciais para Windows, com documentação e código aberto para consulta. Ainda precisam de validação prática.
+
+## Activity lab
+
+<img src="assets/activity.svg" width="100%" alt="Public repository activity" />
+
+Painel gerado com dados públicos dos repositórios. Não representa contribuições privadas nem certificações.
+
+## Portfolio web
+
+[Website source](docs/index.html) · [GitHub Pages (quando habilitado)](https://petrocelli900.github.io/Petrocelli900/)
+
+<!-- ultimate-end -->
