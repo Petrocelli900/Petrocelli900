@@ -15,11 +15,12 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           python3 scripts/metrics.py
+          python3 scripts/activity.py
       - name: Publish dashboard
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add assets/metrics.svg
+          git add assets/metrics.svg assets/activity.svg
           if git diff --cached --quiet; then exit 0; fi
           git commit -m 'Refresh public portfolio metrics'
           git push
