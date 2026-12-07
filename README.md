@@ -1,76 +1,90 @@
-<p align="center">
-  <img src="https://raw.githubusercontent.com/Petrocelli900/Petrocelli900/main/assets/banner.svg" alt="João Petrocelli — Java, Python, Backend e Automação" width="100%">
-</p>
+<div align="center">
+  <img src="assets/banner.svg" width="100%" alt="Petrocelli - NexTech Informatica" />
 
-<p align="center">
-  <a href="https://github.com/Petrocelli900/Petrocelli900/blob/main/PORTFOLIO.md"><strong>Portfólio técnico</strong></a>
-  &nbsp; · &nbsp;
-  <a href="#java">Java</a>
-  &nbsp; · &nbsp;
-  <a href="#python">Python</a>
-  &nbsp; · &nbsp;
-  <a href="#forma-de-trabalho">Qualidade e testes</a>
-</p>
+# Petrocelli | Technology Portfolio
 
-## Sobre mim
+**Founder @ NexTech Informática · IT Technician**
 
-Sou o João, desenvolvedor focado em **backend com Java e Python**, com experiência em suporte técnico. Meu portfólio explora regras de negócio, concorrência, persistência e automação por meio de projetos executáveis e documentados.
+Tecnologia aplicada a problemas reais | Technology for real-world problems
 
-**Objetivo profissional:** oportunidades de estágio e desenvolvimento júnior.
+[![GitHub](https://img.shields.io/badge/GitHub-Petrocelli900-111827?style=for-the-badge&logo=github)](https://github.com/Petrocelli900)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Repositories-0891b2?style=for-the-badge)](https://github.com/Petrocelli900?tab=repositories)
+[![Focus](https://img.shields.io/badge/Focus-IT%20%26%20Automation-7c3aed?style=for-the-badge)](#areas-de-interesse)
+</div>
 
-<p>
-  <img src="https://img.shields.io/badge/Java-17-ED8B00?style=flat-square&amp;logo=openjdk&amp;logoColor=white" alt="Java 17">
-  <img src="https://img.shields.io/badge/Python-3.11%2B-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white" alt="Python 3.11+">
-  <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&amp;logo=sqlite&amp;logoColor=white" alt="SQLite">
-  <img src="https://img.shields.io/badge/React-20232A?style=flat-square&amp;logo=react&amp;logoColor=61DAFB" alt="React">
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&amp;logo=githubactions&amp;logoColor=white" alt="GitHub Actions">
-</p>
+---
 
-## Por onde começar
+## Sobre mim | About me
 
-| Se você quer explorar… | Comece por |
+Sou fundador da **NexTech Informática** e técnico em informática. Este espaço reúne minha trajetória tecnológica, experiências práticas e projetos de aprendizado. Meu objetivo é transformar conhecimento técnico em soluções úteis, organizadas e documentadas.
+
+I am the founder of NexTech Informática and an IT technician. This portfolio brings together practical technology experiments, learning projects and solutions focused on everyday IT challenges.
+
+## Áreas de interesse
+
+| Área | Foco |
 | --- | --- |
-| Consistência e concorrência | [Reservas de estoque](https://github.com/Petrocelli900/inventory-reservations-java) |
-| API HTTP com persistência | [API de tarefas com SQLite](https://github.com/Petrocelli900/sqlite-task-api-python) |
-| Estruturas de dados e tempo | [Cache LRU com TTL](https://github.com/Petrocelli900/expiring-lru-cache-java) |
-| Automação com arquivos | [Qualidade de dados CSV](https://github.com/Petrocelli900/data-quality-python) |
+| Hardware | Diagnóstico, manutenção e desempenho |
+| Infraestrutura | Redes, estações de trabalho e sistemas |
+| Automação | Redução de tarefas repetitivas e scripts |
+| Desenvolvimento | Ferramentas úteis e interfaces |
+| Segurança | Boas práticas, backups e proteção de dados |
+| Documentação | Guias, instalação e manutenção |
 
-## Java
+## NexTech Informática
 
-| Projeto | Implementação |
+Um espaço dedicado à tecnologia, suporte e soluções de informática. O portfólio pretende demonstrar soluções reproduzíveis, com atenção à qualidade e à experiência de uso.
+
+## Laboratório de tecnologia | Technology lab
+
+<div align="center">
+
+![Windows](https://img.shields.io/badge/Windows-0078D4?style=for-the-badge&logo=windows&logoColor=white)
+![PowerShell](https://img.shields.io/badge/PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
+
+</div>
+
+Ferramentas utilizadas ou exploradas neste portfólio; os selos não representam certificações.
+
+## Projetos | Projects
+
+[Explore os repositórios públicos e seus códigos-fonte](https://github.com/Petrocelli900?tab=repositories).
+
+## Roadmap NexTech
+
+Os itens abaixo são propostas de desenvolvimento, não produtos já publicados.
+
+| Projeto planejado | Objetivo |
 | --- | --- |
-| [Inventory Reservations](https://github.com/Petrocelli900/inventory-reservations-java) | Reserva atômica de estoque, idempotência e máquina de estados |
-| [Expiring LRU Cache](https://github.com/Petrocelli900/expiring-lru-cache-java) | Cache genérico, expiração, capacidade limitada e sincronização |
-| [Checkout Pricing](https://github.com/Petrocelli900/checkout-pricing-java) | Cálculo monetário, descontos e regras de frete com BigDecimal |
-| [Task Queue](https://github.com/Petrocelli900/task-queue-java) | Aquisição concorrente, retentativas e relógio controlável |
-| [Expense Ledger](https://github.com/Petrocelli900/expense-ledger-java) | Lançamentos imutáveis, relatórios mensais e exportação CSV |
+| System Monitor | Monitoramento de CPU, memória e disco |
+| PhoneBox | Dashboard de monitoramento acessível pelo celular |
+| Network Diagnostics | Ferramentas de diagnóstico de rede |
+| Hardware Inventory | Inventário de equipamentos |
+| Backup Manager | Rotinas de backup e verificação |
+| Help Desk | Organização de chamados técnicos |
+| Portfolio Web | Apresentação de projetos e documentação |
 
-## Python
+## GitHub dashboard
 
-| Projeto | Implementação |
-| --- | --- |
-| [SQLite Task API](https://github.com/Petrocelli900/sqlite-task-api-python) | HTTP, SQLite, paginação e testes de integração |
-| [Data Quality](https://github.com/Petrocelli900/data-quality-python) | Esquemas CSV, validação de tipos, unicidade e relatórios JSON |
-| [Dependency Planner](https://github.com/Petrocelli900/dependency-planner-python) | Grafos DAG, ordenação topológica e detecção de ciclos |
-| [File Integrity](https://github.com/Petrocelli900/file-integrity-python) | Manifestos SHA-256 e comparação de diretórios |
-| [Log Insights](https://github.com/Petrocelli900/log-insights-python) | Logs JSONL, taxa HTTP 5xx, percentil p95 e agregação |
+<div align="center">
+<img src="assets/metrics.svg" width="100%" alt="Public GitHub metrics" />
+</div>
 
-## Forma de trabalho
+Métricas públicas atualizadas automaticamente pelo GitHub Actions. Não incluem atividade privada.
 
-**Código verificável:** cada projeto inclui instruções de execução, testes e um workflow do GitHub Actions.
+## Padrão de qualidade | Engineering principles
 
-**Decisões explícitas:** documentos técnicos explicam invariantes, compromissos e limites da implementação.
+- Documentação clara e instruções de instalação.
+- Código organizado e alterações rastreáveis.
+- Segurança e privacidade desde o início.
+- Testes e exemplos sempre que aplicáveis.
+- Projetos úteis, com evolução transparente.
 
-**Escopo definido:** os READMEs distinguem o que funciona hoje das possibilidades de evolução.
+## Contato | Connect
 
-**[Ver os estudos de caso e as decisões técnicas →](https://github.com/Petrocelli900/Petrocelli900/blob/main/PORTFOLIO.md)**
+[GitHub — Petrocelli900](https://github.com/Petrocelli900)
 
-<details>
-<summary><strong>Estudos complementares em frontend</strong></summary>
-
-- [Cadastro de usuários — React, Vite e JSON Server](https://github.com/Petrocelli900/atividade-react-vite-jsonserver-)
-- [Mini projeto React](https://github.com/Petrocelli900/mini-projeto-react)
-
-</details>
-
-<sub>Projetos de estudo desenvolvidos com assistência de IA, identificada na documentação de cada repositório.</sub>
+---
+<div align="center"><strong>NEXTECH INFORMÁTICA</strong><br/>Build. Learn. Improve.</div>
