@@ -111,3 +111,27 @@ Painel gerado com dados públicos dos repositórios. Não representa contribuiç
 [Website source](docs/index.html) · [GitHub Pages (quando habilitado)](https://petrocelli900.github.io/Petrocelli900/)
 
 <!-- ultimate-end -->
+
+<!-- elite-start -->
+## NexTech Elite | Engineering Lab
+
+![Animated identity](assets/elite.svg)
+
+| Project | Purpose |
+| --- | --- |
+| [Backup Manager](https://github.com/Petrocelli900/nextech-backup-manager) | Versioned local snapshots |
+| [Windows Health](https://github.com/Petrocelli900/nextech-windows-optimizer) | Read-only system diagnostics |
+| [Help Desk](https://github.com/Petrocelli900/nextech-help-desk) | Local SQLite ticket management |
+| [IT Assistant](https://github.com/Petrocelli900/nextech-ai-assistant) | Rule-based support prototype |
+| [PhoneBox](https://github.com/Petrocelli900/nextech-phonebox) | Local mobile browser dashboard |
+
+## Contribution laboratory
+
+![Contribution skyline](assets/skyline.svg)
+
+![Contribution animation](assets/snake.svg)
+
+Public contribution data only; panels refresh via GitHub Actions. Projects are early prototypes, not production releases.
+
+[Explore all repositories](https://github.com/Petrocelli900?tab=repositories) | [GitHub achievements](https://github.com/Petrocelli900?tab=achievements)
+<!-- elite-end -->
