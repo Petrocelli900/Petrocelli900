@@ -135,3 +135,22 @@ Public contribution data only; panels refresh via GitHub Actions. Projects are e
 
 [Explore all repositories](https://github.com/Petrocelli900?tab=repositories) | [GitHub achievements](https://github.com/Petrocelli900?tab=achievements)
 <!-- elite-end -->
+
+
+<!-- nextech-v6 -->
+## NexTech Software Center
+
+[Desktop preview downloads](https://github.com/Petrocelli900/nextech-desktop/releases) | [Software catalog](https://petrocelli900.github.io/Petrocelli900/downloads.html)
+
+- [NexTech System Monitor](https://github.com/Petrocelli900/nextech-system-monitor)
+- [NexTech Network Diagnostics](https://github.com/Petrocelli900/nextech-network-diagnostics)
+- [NexTech Hardware Inventory](https://github.com/Petrocelli900/nextech-hardware-inventory)
+- [NexTech Backup Manager](https://github.com/Petrocelli900/nextech-backup-manager)
+- [NexTech Windows Optimizer](https://github.com/Petrocelli900/nextech-windows-optimizer)
+- [NexTech Help Desk](https://github.com/Petrocelli900/nextech-help-desk)
+- [NexTech Ai Assistant](https://github.com/Petrocelli900/nextech-ai-assistant)
+- [NexTech Phonebox](https://github.com/Petrocelli900/nextech-phonebox)
+- [NexTech Desktop](https://github.com/Petrocelli900/nextech-desktop)
+
+Projects are experimental; see individual documentation and build status.
+<!-- /nextech-v6 -->
