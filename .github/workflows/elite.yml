@@ -1,0 +1,28 @@
+name: Elite contributions
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 5 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: elite-contributions
+  cancel-in-progress: false
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Render public contribution data
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/elite.py
+      - name: Publish charts
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/skyline.svg assets/snake.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Refresh contribution charts'
+          git pull --rebase
+          git push
